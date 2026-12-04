@@ -1,7 +1,7 @@
 import 'dart:io';
 import 'package:flutter/material.dart';
 import '../database/database.dart';
-import '../utils/foto.dart';
+import '../utils/camara_helper.dart';
 import '../utils/formato.dart';
 
 class FiadoForm extends StatefulWidget {
